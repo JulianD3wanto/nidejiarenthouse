@@ -1,8 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    remotePatterns: [],
-  },
+  // output: 'export',  // Hapus jika pakai SSR / Node.js runtime
+  reactStrictMode: true,
 };
 
-export default nextConfig;
+export default nextConfig; // gunakan export default di .mjs
